@@ -6,11 +6,13 @@ Funcionalidade: Depósito no banco da plataforma
   Para praticar depósito via API e tela
 
   Contexto:
-    Dado faço login com o meu usuário do arquivo .env
+    Dado que acesso a plataforma
+    Quando faço login com o meu usuário do arquivo .env
 
+    @depositoTela
     Cenário: Depósito pela tela com sucesso
         Quando acesso o módulo Banco QA
-        E adiciono um valor do depósito
-        E adiciono saldo 
-        Então vejo a mensagem "Saldo adicionado com sucesso"
+        E adiciono no valor do depósito "100"
+        E adiciono saldo
+        Então vejo a mensagem "Saldo adicionado com sucesso."
 

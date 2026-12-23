@@ -1,17 +1,18 @@
 import { expect } from '@playwright/test';
 import { When, Then } from '../support/bdd.js';
+import { BancoPage } from '../pages/BancoPage.js';
 
-When('acesso o módulo Banco QA', async ({}) => {
-  // Step: Quando acesso o módulo Banco QA
-  // From: features\banco.feature:12:9
+When('acesso o módulo Banco QA', async ({ page }) => {
+  const banco = new BancoPage(page);
+  await banco.acessarBanco();
 });
 
-When('adiciono um valor do depósito', async ({}) => {
-  // Step: E adiciono um valor do depósito
-  // From: features\banco.feature:13:9
+When('adiciono no valor do depósito {string}', async ({ page }, valor) => {
+  const banco = new BancoPage(page);
+  await banco.preencherValorDeposito(valor);
 });
 
-When('adiciono saldo', async ({}) => {
-  // Step: E adiciono saldo
-  // From: features\banco.feature:14:9
+When('adiciono saldo', async ({ page }) => {
+  const banco = new BancoPage(page);
+  await banco.adicionarSaldo();
 });
