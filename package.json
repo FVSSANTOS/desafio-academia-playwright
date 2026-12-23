@@ -1,0 +1,17 @@
+{
+  "name": "academia-playwright",
+  "version": "1.0.0",
+  "description": "Projeto da Academia de Automação: Playwright + Cucumber",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "bddgen && playwright test",
+    "test:headed": "bddgen && playwright test --headed",
+    "test:ui": "bddgen && playwright test --ui",
+    "report": "playwright show-report"
+  },
+  "devDependencies": {
+    "@playwright/test": "1.66.0",
+    "playwright-bdd": "9.2.1"
+  }
+}

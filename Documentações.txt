@@ -1,0 +1,9 @@
+Playwright: playwright. dev/docs/intro
+
+playwright-bdd (o Cucumber dentro do Playwright): vitalets.github.io/playwright-bdd
+
+Gherkin (Dado, Quando, Então): cucumber. io/docs/gherkin/reference
+
+JavaScript (MDN, em portugues): developer.mozilla.org/pt-BR/docs/Web/JavaScript
+
+Git (livro oficial, em portugues): git-scm.com/book/pt-br/v2

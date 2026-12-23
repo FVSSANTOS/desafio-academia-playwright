@@ -1,0 +1,9 @@
+{
+  // Liga cada frase da .feature ao step correspondente (Ctrl+clique)
+  "cucumberautocomplete.steps": ["steps/**/*.js"],
+  "cucumberautocomplete.strictGherkinCompletion": false,
+  "cucumberautocomplete.strictGherkinValidation": false,
+
+  // Academia: recursos de IA do VS Code desligados (IA é proibida no desafio)
+  "chat.disableAIFeatures": false
+}
