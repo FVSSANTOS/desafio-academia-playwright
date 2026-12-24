@@ -1,11 +1,11 @@
 # language: pt
-@banco
+@desafio
 Funcionalidade: Depósito no banco da plataforma
   Como QA
   Quero acessar o módulo Banco QA
   Para praticar depósito via API e tela
    
-    @depositoTela
+    @desafioTela
     Cenário: Depósito pela tela com sucesso
         Dado que acesso a plataforma
         Quando faço login com o meu usuário do arquivo .env
@@ -14,7 +14,7 @@ Funcionalidade: Depósito no banco da plataforma
         E adiciono saldo
         Então vejo a mensagem "Saldo adicionado com sucesso."
 
-    @depositoAPI
+    @desafioAPI
     Cenário: Depósito pela API com sucesso
         Dado que faço login pela API com dados do .env
         E a API responde com o status 200
